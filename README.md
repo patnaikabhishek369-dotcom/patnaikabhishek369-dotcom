@@ -41,6 +41,7 @@
 - Power BI
 - SQL
 - MySQL
+- Python (basic)
 - Excel
 - Tableau
 - DAX
@@ -48,6 +49,7 @@
 - Agile Scrum
 - Jira
 - Notion
+- Github
 
 ## Featured Projects
 
