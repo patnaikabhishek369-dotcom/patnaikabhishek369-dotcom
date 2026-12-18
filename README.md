@@ -51,6 +51,12 @@
 
 ## Featured Projects
 
+#### Travel Bookings & EMI Risk Analytics
+
+- End-to-end analytics on 389K synthetic travel booking and EMI records using Python, MySQL, Excel, and Power BI
+- Found that low-income customers default on EMI at 9.0% vs 1.4% for high income
+- [View project on GitHub](https://github.com/patnaikabhishek369-dotcom/travel-emi-analytics)
+
 ### Contractor Workforce Risk Intelligence System
 - Workforce analytics solution using SQL, Excel, and Power BI
 - Identified absenteeism risks and vendor cost leakage
